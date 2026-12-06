@@ -1,0 +1,1 @@
+import {Header,Footer} from "../../components/Site"; export default function About(){return <><Header/><main className="wrap section"><h1>About TreadNest</h1><p className="muted">TreadNest shares accessible articles, useful technology insights and practical digital guides for curious readers.</p></main><Footer/></>}
