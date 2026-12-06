@@ -1,0 +1,1 @@
+import {Header,Footer} from "../../components/Site"; export default function Contact(){return <><Header/><main className="wrap section"><h1>Contact</h1><p className="muted">For feedback, corrections or collaboration enquiries, email: hello@treadnest.com (replace with your working email before launch).</p></main><Footer/></>}
