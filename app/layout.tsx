@@ -1,0 +1,1 @@
+import "./globals.css"; import type { Metadata } from "next"; export const metadata: Metadata = {title:"TreadNest | Ideas, Technology & Guides",description:"Fresh ideas, practical technology articles and helpful digital guides."}; export default function RootLayout({children}:{children:React.ReactNode}) { return <html lang="en"><body>{children}</body></html>; }
